@@ -1,4 +1,5 @@
 first_name = "Nopparat"
 last_name = "Nadee"
 
-print(first_name, last_name)
+whole_name = first_name + " " + last_name
+print(whole_name)
