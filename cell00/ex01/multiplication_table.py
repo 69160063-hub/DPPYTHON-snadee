@@ -1,7 +1,12 @@
-number = int(input("Enter a number less than 25\n").strip())
+def main() -> None:
+    try:
+        num = int(input("Enter a number\n"))
+    except ValueError:
+        return
 
-if number > 25:
-    print("Error")
-else:
-    for i in range(number, 26):
-        print(f"Inside the loop, my variable is {i}")
+    for i in range(10):
+        print(f"{i} x {num} = {i * num}")
+
+
+if __name__ == "__main__":
+    main()
